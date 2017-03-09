@@ -6,3 +6,4 @@
 [javacript timer](#javscript-timer)
 ### 框架知识
 [angular guide](#angular-guide)
+[typescript guide](#typescript-guide)
