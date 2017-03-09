@@ -3,4 +3,4 @@
 
 2. operator first
 3. tab->empty
-4. <img/>-><img>
+4. `<img/>` -> `<img>`
