@@ -1,10 +1,13 @@
-欢迎访问frontend-articles wiki!
+Welcome to the **frontend-articles** wiki!
 
-##目录
+## Contents
 
-### 前端基础知识
+### font-end basically
 1. [javacript timer](#javscript-timer)
 
-### 框架知识
+### front-end frameworks
 1. [angular guide](#angular-guide)
 2. [typescript guide](#typescript-guide)
+
+### computer technology
+1. [git guide](#git-guide)
