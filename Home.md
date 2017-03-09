@@ -2,4 +2,4 @@
 
 目录
 
-1. javacript timer(#javscript-timer)
+1. [javacript timer](#javscript-timer)
