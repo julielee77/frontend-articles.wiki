@@ -3,7 +3,7 @@
 ##目录
 
 ### 前端基础知识
-[javacript timer](#javscript-timer)
+1. [javacript timer](#javscript-timer)
 ### 框架知识
-[angular guide](#angular-guide)
-[typescript guide](#typescript-guide)
+1. [angular guide](#angular-guide)
+2. [typescript guide](#typescript-guide)
