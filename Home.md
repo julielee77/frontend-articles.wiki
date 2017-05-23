@@ -4,8 +4,8 @@
 ### javascript
 - [timer](javascript-timer)
 - [Date object](javascript-date-object)
-- [module](javascript-module]
-- [javascript tips](javascript-tips]
+- [module](javascript-module）
+- [javascript tips](javascript-tips）
 
 ### css
 - [css guide]
