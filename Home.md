@@ -4,8 +4,8 @@
 ### javascript
 - [timer](javascript-timer)
 - [Date object](javascript-date-object)
-- [module](javascript-module）
-- [javascript tips](javascript-tips）
+- [module](javascript-module)
+- [javascript tips](javascript-tips)
 
 ### css
 - [css guide](css-guide)
@@ -26,5 +26,5 @@
 
 ### 计算机／系统技术
 - [git guide](git-guide)
-- [linux guide]
+- [linux guide](linux-guide)
 - [REST&RESTful](rest&restful)
