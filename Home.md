@@ -3,7 +3,7 @@ Welcome to the **frontend-articles** wiki!
 ## Contents
 
 ### font-end basically
-1. [javacript timer](javscript-timer)
+1. [javacript timer](javascript-timer)
 
 ### front-end frameworks
 1. [angular guide](angular-guide)
