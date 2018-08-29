@@ -73,3 +73,7 @@ git reset错误解决方法：
 git reflog
 git reset --hard XXXXXX
 ```
+### git subtree
+提交dist到gh-pages分支
+git subtree add ...
+git subtree push --prefix=dist origin gh-pages
