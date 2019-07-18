@@ -21,7 +21,6 @@
 - [chrome develop toolkit](chrome-develop-toolkit)
 - [fi3 guide](fis3-guide)
 - [code style](code-style)
-- [Sublime Text3 guide](sublime-text3-guide)
 - [web的各种性能工具](web的各种性能工具)
 
 ### 计算机／系统技术
