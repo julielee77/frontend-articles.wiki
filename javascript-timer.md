@@ -1,5 +1,6 @@
-### 定时器的使用
-javascript提供了两种定时器，即全局函数`setTimeout()`和`setInterval()`，并有对应的`cancel`函数
+### 定时器介绍
+javascript提供了两种定时器（标准js并未提供，但各浏览器环境和node.js提供了），即全局函数`setTimeout`和`setInterval`，并有对应的`cancel`函数。
+`setTimout`和`setInterval`是异步代码，js是单线程，只有但没有任何同步代码执行时才执行异步代码。
 ## setTimeout 延时定时器
 定时器只调用一次处理函数，故`cancel`不是很亟需。
 ```
