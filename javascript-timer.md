@@ -1,11 +1,11 @@
-###定时器的使用
+### 定时器的使用
 javascript提供了两种定时器，即全局函数`setTimeout()`和`setInterval()`，并有对应的`cancel`函数
-##setTimeout 延时定时器
+## setTimeout 延时定时器
 定时器只调用一次处理函数，故`cancel`不是很亟需。
 ```
 var timer=setTimeout(handle,1000);
 ```
-##interval 间隔定时器
+## interval 间隔定时器
 定时器会按间隔调用，直到`cancel`定时器
 ```
 var count=0;
@@ -17,7 +17,7 @@ var timer=setInterVal(function(){
   count+++;
 },1000);
 ```
-##定时器妙用
+## 定时器妙用
 ### setTimeout实现setInterval功能
 ```
 var count=0;
