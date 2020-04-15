@@ -156,6 +156,20 @@ AMD的实现如require.js、nodejs等。
     
     domready/text/image/json/mdown等
 
+cmd和amd兼容写法：
+`!(function(global) {
+    // ...
+    var thunder = {};
+    if (typeof module !== 'undefined' && module.exports) {
+        module.exports = thunder;
+    } else if (typeof define === 'function' && define.amd) {
+        define(function() {
+            return thunder;
+        });
+    } else {
+        global.thunder = thunder;
+    }
+})(window);`
 
 // TODO:
 CMD
