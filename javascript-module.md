@@ -157,4 +157,10 @@ AMD的实现如require.js、nodejs等。
     domready/text/image/json/mdown等
 
 
+// TODO:
+CMD
+AMD
+UMD
 
+es6
+node
