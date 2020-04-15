@@ -157,6 +157,7 @@ AMD的实现如require.js、nodejs等。
     domready/text/image/json/mdown等
 
 cmd和amd兼容写法：
+
 `!(function(global) {
     // ...
     var thunder = {};
@@ -172,6 +173,7 @@ cmd和amd兼容写法：
 })(window);`
 
 // TODO:
+
 CMD
 AMD
 UMD
