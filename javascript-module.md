@@ -67,7 +67,7 @@ ES6已支持class和module，但各设备平台全面还需要一些时间。
     var module=(function(mod){
         //...
         return mod;
-    })(window.module||{});
+    })(module||{});
     ```
 6. 输入全局变量
     ```
